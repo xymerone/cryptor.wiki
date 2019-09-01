@@ -3,9 +3,8 @@
 
 The following modules are needed for the script to work: - progressbar - cryptography We drop the files we want to encrypt into the folder 'cprypt_files' and run the script. To work, you need an encryption key, you can get it like this:
 
-`from cryptography.fernet import Fernet`
-
-`print(Fernet.generate_key())`
+`from cryptography.fernet import Fernet
+print(Fernet.generate_key())`
 
 > Please note that the key is generated in bytes format; to use it, you need to turn it into a string.
 
