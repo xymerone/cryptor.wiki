@@ -5,7 +5,9 @@ The following modules are needed for the script to work: - progressbar - cryptog
 
 `from cryptography.fernet import Fernet`
 `print(Fernet.generate_key())`
+
 > Please note that the key is generated in bytes format; to use it, you need to turn it into a string.
+
 `from cryptography.fernet import Fernet`
 `print(Fernet.generate_key().decode('utf-8'))`
 Once you have created the key, you can perform encryption - decrypt files.
